@@ -1,0 +1,23 @@
+.order-success {
+    text-align: center;
+    max-width: 600px;
+    margin: 4rem auto;
+}
+
+.checkmark {
+    font-size: 5rem;
+    color: var(--success);
+    margin-bottom: 1rem;
+    display: block;
+    animation: fadeIn 0.8s ease-out;
+}
+
+.confirmation-card-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.order-summary-header {
+    border-bottom: 1px solid var(--border); 
+    padding-bottom: 1rem;
+}

@@ -1,0 +1,31 @@
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.product-image {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.price-tag {
+    font-size: 1.25rem;
+    color: var(--success);
+    font-weight: 700;
+}
+
+.product-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.action-bar {
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
